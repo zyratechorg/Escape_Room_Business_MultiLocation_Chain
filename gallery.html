@@ -26,7 +26,7 @@
             <!-- Desktop Menu -->
             <div class="collapse navbar-collapse d-none d-xl-flex justify-content-between" id="desktopMenu">
                 <ul class="navbar-nav mx-auto">
-                    <li class="nav-item"><a class="nav-link active" href="index.html">Home 1</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home 1</a></li>
                     <li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
                     <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
                     <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
@@ -35,14 +35,14 @@
                     <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
                     <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
                 </ul>
-                 <div class="d-flex align-items-center gap-3">
-                    <a href="login.html" class="btn-navbar-login">Login</a>
+                  <div class="d-flex align-items-center gap-3">
                     <!-- RTL Toggle -->
                     <button onclick="toggleRTL()" class="btn-navbar-icon">RTL</button>
                     <!-- Theme Toggle -->
                     <button id="theme-toggle" class="btn-navbar-icon">
                         <i class="bi bi-sun fs-5"></i>
                     </button>
+                    <a href="login.html" class="btn-navbar-login">Login</a>
                 </div>
             </div>
         </div>
@@ -68,11 +68,11 @@
                 <li class="nav-item"><a class="nav-link fs-5 py-2" href="dashboard.html">Dashboard</a></li>
             </ul>
             <div class="d-grid gap-2">
-                <a href="login.html" class="btn-navbar-login mb-2">Login</a>
-                <div class="d-flex gap-2 w-100">
+                <div class="d-flex gap-2 w-100 mb-2">
                     <button onclick="toggleRTL()" class="btn btn-outline-secondary fw-bold w-50 py-2 flex-grow-1" style="color: var(--text-color);">RTL</button>
                     <button class="btn btn-outline-secondary fw-bold w-50 py-2 flex-grow-1 theme-toggle-btn" style="color: var(--text-color);"><i class="bi bi-sun"></i> Theme</button>
                 </div>
+                <a href="login.html" class="btn-navbar-login">Login</a>
             </div>
         </div>
     </div>
@@ -84,13 +84,76 @@
                 <p class="lead">A sneak peek into our immersive escape rooms.</p>
             </div>
         </section>
-        <section class="py-4 bg-dark text-white text-center">
+        <section class="py-5 bg-dark text-white">
             <div class="container py-4">
-                <h2 class="fw-bold mb-4">The Experience</h2>
+                <div class="text-center mb-5">
+                    <span class="section-label">Sneak Peek</span>
+                    <h2 class="section-title fw-bold">The Experience</h2>
+                    <p class="section-subtitle mx-auto">Explore high-quality captures of our beautifully engineered puzzle rooms.</p>
+                </div>
+                
                 <div class="row g-4">
-                    <div class="col-md-4"><img src="assets/images/room1.jpg" class="img-fluid rounded" alt="The Heist Room" style="aspect-ratio: 4/3; width: 100%; height: auto; object-fit: cover;"></div>
-                    <div class="col-md-4"><img src="assets/images/zombie.jpg" class="img-fluid rounded" alt="Zombie Outbreak Room" style="aspect-ratio: 4/3; width: 100%; height: auto; object-fit: cover;"></div>
-                    <div class="col-md-4"><img src="assets/images/asylum.jpg" class="img-fluid rounded" alt="Asylum Room" style="aspect-ratio: 4/3; width: 100%; height: auto; object-fit: cover;"></div>
+                    <!-- Row 1: Asymmetric layout -->
+                    <div class="col-md-8">
+                        <div class="img-hover-zoom rounded-4 shadow-lg position-relative overflow-hidden" style="height: 350px;">
+                            <img src="assets/images/room1.jpg" class="w-100 h-100" alt="The Heist Room" style="object-fit: cover;">
+                            <div class="position-absolute bottom-0 start-0 w-100 p-3 bg-gradient" style="background: linear-gradient(transparent, rgba(0,0,0,0.85));">
+                                <h4 class="fw-bold mb-0 text-white">The Heist</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="img-hover-zoom rounded-4 shadow-lg position-relative overflow-hidden" style="height: 350px;">
+                            <img src="assets/images/zombie.jpg" class="w-100 h-100" alt="Zombie Outbreak Room" style="object-fit: cover;">
+                            <div class="position-absolute bottom-0 start-0 w-100 p-3 bg-gradient" style="background: linear-gradient(transparent, rgba(0,0,0,0.85));">
+                                <h4 class="fw-bold mb-0 text-white">Zombie Outbreak</h4>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Row 2: Asymmetric layout -->
+                    <div class="col-md-4">
+                        <div class="img-hover-zoom rounded-4 shadow-lg position-relative overflow-hidden" style="height: 300px;">
+                            <img src="assets/images/asylum.jpg" class="w-100 h-100" alt="Asylum Room" style="object-fit: cover;">
+                            <div class="position-absolute bottom-0 start-0 w-100 p-3 bg-gradient" style="background: linear-gradient(transparent, rgba(0,0,0,0.85));">
+                                <h4 class="fw-bold mb-0 text-white">Asylum</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="img-hover-zoom rounded-4 shadow-lg position-relative overflow-hidden" style="height: 300px;">
+                            <img src="assets/images/mars.jpg" class="w-100 h-100" alt="Mars Rescue Room" style="object-fit: cover;">
+                            <div class="position-absolute bottom-0 start-0 w-100 p-3 bg-gradient" style="background: linear-gradient(transparent, rgba(0,0,0,0.85));">
+                                <h4 class="fw-bold mb-0 text-white">Mars Rescue</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="img-hover-zoom rounded-4 shadow-lg position-relative overflow-hidden" style="height: 300px;">
+                            <img src="assets/images/pharaoh.jpg" class="w-100 h-100" alt="Pharaoh's Tomb Room" style="object-fit: cover;">
+                            <div class="position-absolute bottom-0 start-0 w-100 p-3 bg-gradient" style="background: linear-gradient(transparent, rgba(0,0,0,0.85));">
+                                <h4 class="fw-bold mb-0 text-white">Pharaoh's Tomb</h4>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Row 3: Asymmetric layout -->
+                    <div class="col-md-4">
+                        <div class="img-hover-zoom rounded-4 shadow-lg position-relative overflow-hidden" style="height: 350px;">
+                            <img src="assets/images/room2.jpg" class="w-100 h-100" alt="Secret Agent Room" style="object-fit: cover;">
+                            <div class="position-absolute bottom-0 start-0 w-100 p-3 bg-gradient" style="background: linear-gradient(transparent, rgba(0,0,0,0.85));">
+                                <h4 class="fw-bold mb-0 text-white">Secret Agent</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-8">
+                        <div class="img-hover-zoom rounded-4 shadow-lg position-relative overflow-hidden" style="height: 350px;">
+                            <img src="assets/images/submarine.jpg" class="w-100 h-100" alt="Submarine Down Room" style="object-fit: cover;">
+                            <div class="position-absolute bottom-0 start-0 w-100 p-3 bg-gradient" style="background: linear-gradient(transparent, rgba(0,0,0,0.85));">
+                                <h4 class="fw-bold mb-0 text-white">Submarine Down</h4>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>

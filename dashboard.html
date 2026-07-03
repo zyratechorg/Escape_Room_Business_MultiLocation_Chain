@@ -11,9 +11,6 @@
 </head>
 <body>
 
-
-    
-
     <div class="d-flex" id="wrapper">
         <!-- Sidebar -->
         <div class="sidebar offcanvas-xl offcanvas-start d-flex flex-column p-3" tabindex="-1" id="sidebar" aria-labelledby="sidebarLabel" style="width: 250px;">
@@ -59,19 +56,6 @@
                 </li>
             </ul>
             <hr>
-            <div class="dropup mb-2">
-                <a href="#" class="sidebar-admin-link d-flex align-items-center text-decoration-none px-3 py-2" id="dropdownUserSidebar" data-bs-toggle="dropdown" aria-expanded="false">
-                    <img src="assets/images/admin.jpg" alt="" width="32" height="32" class="rounded-circle me-2">
-                    <span class="flex-grow-1">Admin</span>
-                    <i class="bi bi-chevron-up ms-2"></i>
-                </a>
-                <ul class="dropdown-menu dropdown-menu-dark text-small shadow" aria-labelledby="dropdownUserSidebar">
-                    <li><a class="dropdown-item" href="#">Settings</a></li>
-                    <li><a class="dropdown-item" href="#">Profile</a></li>
-                    <li><hr class="dropdown-divider"></li>
-                    <li><a class="dropdown-item" href="login.html">Sign out</a></li>
-                </ul>
-            </div>
             <div>
                 <a href="login.html" class="nav-link text-danger d-flex align-items-center px-3 py-2" style="font-weight: 500; border-radius: 10px; transition: background 0.2s;" onmouseover="this.style.background='rgba(220,53,69,0.1)'" onmouseout="this.style.background='transparent'">
                     <i class="bi bi-box-arrow-right me-2"></i> Logout
@@ -89,6 +73,18 @@
                 <div class="ms-auto d-flex align-items-center gap-3">
                     <button onclick="toggleRTL()" class="btn-navbar-icon">RTL</button>
                     <button id="theme-toggle" class="btn-navbar-icon"><i class="bi bi-sun"></i></button>
+                    
+                    <!-- User Profile Dropdown -->
+                    <div class="dropdown">
+                        <a href="#" class="d-flex align-items-center text-decoration-none dropdown-toggle px-2 py-1 rounded" id="dropdownUserHeader" data-bs-toggle="dropdown" aria-expanded="false" style="color: var(--text-color); font-weight: 500; border: 1.5px solid var(--card-border); background: transparent; transition: all 0.3s ease; height: 38px;" onmouseover="this.style.borderColor='var(--primary-color)'; this.style.color='var(--primary-color)';" onmouseout="this.style.borderColor='var(--card-border)'; this.style.color='var(--text-color)';">
+                            <img src="assets/images/admin.jpg" alt="Admin Profile" width="24" height="24" class="rounded-circle me-2">
+                            <span class="d-none d-sm-inline me-1">Admin</span>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end dropdown-menu-dark text-small shadow" aria-labelledby="dropdownUserHeader">
+                            <li><a class="dropdown-item" href="#">Settings</a></li>
+                            <li><a class="dropdown-item" href="#">Profile</a></li>
+                        </ul>
+                    </div>
                 </div>
             </nav>
 

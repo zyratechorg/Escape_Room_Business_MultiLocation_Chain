@@ -29,8 +29,8 @@
             <!-- Desktop Menu -->
             <div class="collapse navbar-collapse d-none d-xl-flex justify-content-between" id="desktopMenu">
                 <ul class="navbar-nav mx-auto">
-                    <li class="nav-item"><a class="nav-link active" href="index.html">Home 1</a></li>
-                    <li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home 1</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="home-2.html">Home 2</a></li>
                     <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
                     <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
                     <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
@@ -38,14 +38,14 @@
                     <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
                     <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
                 </ul>
-                 <div class="d-flex align-items-center gap-3">
-                    <a href="login.html" class="btn-navbar-login">Login</a>
+                  <div class="d-flex align-items-center gap-3">
                     <!-- RTL Toggle -->
                     <button onclick="toggleRTL()" class="btn-navbar-icon">RTL</button>
                     <!-- Theme Toggle -->
                     <button id="theme-toggle" class="btn-navbar-icon">
                         <i class="bi bi-sun fs-5"></i>
                     </button>
+                    <a href="login.html" class="btn-navbar-login">Login</a>
                 </div>
             </div>
         </div>
@@ -62,7 +62,7 @@
         <div class="offcanvas-body">
             <ul class="navbar-nav mb-4">
                 <li class="nav-item"><a class="nav-link fs-5 py-2" href="index.html">Home 1</a></li>
-                <li class="nav-item"><a class="nav-link fs-5 py-2" href="home-2.html">Home 2</a></li>
+                <li class="nav-item"><a class="nav-link fs-5 py-2 active" href="home-2.html">Home 2</a></li>
                 <li class="nav-item"><a class="nav-link fs-5 py-2" href="about.html">About Us</a></li>
                 <li class="nav-item"><a class="nav-link fs-5 py-2" href="services.html">Services</a></li>
                 <li class="nav-item"><a class="nav-link fs-5 py-2" href="pricing.html">Pricing</a></li>
@@ -71,42 +71,70 @@
                 <li class="nav-item"><a class="nav-link fs-5 py-2" href="dashboard.html">Dashboard</a></li>
             </ul>
             <div class="d-grid gap-2">
-                <a href="login.html" class="btn-navbar-login mb-2">Login</a>
-                <div class="d-flex gap-2 w-100">
+                <div class="d-flex gap-2 w-100 mb-2">
                     <button onclick="toggleRTL()" class="btn btn-outline-secondary fw-bold w-50 py-2 flex-grow-1" style="color: var(--text-color);">RTL</button>
                     <button class="btn btn-outline-secondary fw-bold w-50 py-2 flex-grow-1 theme-toggle-btn" style="color: var(--text-color);"><i class="bi bi-sun"></i> Theme</button>
                 </div>
+                <a href="login.html" class="btn-navbar-login">Login</a>
             </div>
         </div>
     </div>
 
     <main>
-        <section class="hero-section d-flex align-items-center" style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('assets/images/corporate-team.jpg') center/cover no-repeat, var(--secondary-color);">
-            <div class="container py-4">
-                <h1 class="display-3 fw-bold mb-4 text-white">Team Building Reimagined</h1>
-                <p class="lead text-white mb-4">Boost morale, improve communication, and test your team's limits in our premium escape rooms.</p>
-                <a href="pricing.html" class="btn btn-primary-custom btn-lg">View Corporate Packages</a>
+        <section class="hero-section py-5 d-flex align-items-center" style="background: linear-gradient(135deg, var(--tertiary-color) 40%, rgba(26,26,46,0.9) 100%); min-height: 80vh; position: relative;">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6 text-start">
+                        <span class="badge bg-secondary mb-3 px-3 py-2 rounded-pill fs-6">Corporate Event Specialist</span>
+                        <h1 class="display-4 fw-black text-white mb-4">Team Building Reimagined</h1>
+                        <p class="lead text-white mb-4" style="opacity: 0.9;">Boost morale, improve communication, and test your team's limits in our premium escape rooms. Tailored for groups of all sizes.</p>
+                        <div class="d-flex gap-3">
+                            <a href="pricing.html" class="btn btn-primary-custom btn-lg">View Corporate Packages</a>
+                            <a href="contact.html" class="btn btn-outline-primary btn-lg">Contact Coordinator</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="position-relative">
+                            <div class="position-absolute translate-middle d-none d-lg-block" style="top: 50%; left: 50%; width: 100%; height: 100%; border: 3px dashed var(--primary-color); border-radius: 16px; transform: translate(-47%, -47%) !important; z-index: 1;"></div>
+                            <img src="assets/images/corporate-team.jpg" alt="Corporate Team Building" class="img-fluid rounded-4 shadow-lg position-relative" style="z-index: 2; border: 1.5px solid var(--card-border); max-height: 450px; width: 100%; object-fit: cover;">
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
         
-        <section class="py-4 text-center">
-            <div class="container">
-                <h2 class="mb-4">Why Choose Us for Corporate Events?</h2>
+        <section class="py-5">
+            <div class="container py-4">
+                <div class="row align-items-center mb-5">
+                    <div class="col-lg-6 text-start">
+                        <span class="section-label">Core Benefits</span>
+                        <h2 class="section-title">Why Choose Us for Corporate Events?</h2>
+                    </div>
+                    <div class="col-lg-6 text-start text-lg-end">
+                        <p class="text-muted">Unlike traditional seminars, our interactive rooms offer real-time metrics on team communication, strategy alignment, and dynamic leadership.</p>
+                    </div>
+                </div>
                 <div class="row g-4">
-                    <div class="col-md-4">
-                        <div class="mb-3"><i class="bi bi-chat-dots-fill text-primary" style="font-size: 4rem;"></i></div>
-                        <h4>Communication</h4>
-                        <p>Our puzzles require active verbal and non-verbal communication.</p>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="custom-card p-4 h-100" style="border-top: 4px solid var(--primary-color);">
+                            <div class="mb-4 text-primary"><i class="bi bi-chat-dots-fill" style="font-size: 3rem;"></i></div>
+                            <h4 class="fw-bold mb-3">Communication</h4>
+                            <p class="text-muted mb-0">Our puzzles are designed to require active verbal and non-verbal communication, breaking down silos across departments.</p>
+                        </div>
                     </div>
-                    <div class="col-md-4">
-                        <div class="mb-3"><i class="bi bi-puzzle-fill text-primary" style="font-size: 4rem;"></i></div>
-                        <h4>Problem Solving</h4>
-                        <p>Teams must think outside the box under high-pressure scenarios.</p>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="custom-card p-4 h-100" style="border-top: 4px solid var(--accent-purple);">
+                            <div class="mb-4 text-accent" style="color: var(--accent-purple);"><i class="bi bi-puzzle-fill" style="font-size: 3rem;"></i></div>
+                            <h4 class="fw-bold mb-3">Problem Solving</h4>
+                            <p class="text-muted mb-0">Teams must think outside the box under high-pressure scenarios, encouraging critical logic and creative strategy.</p>
+                        </div>
                     </div>
-                    <div class="col-md-4">
-                        <div class="mb-3"><i class="bi bi-flag-fill text-primary" style="font-size: 4rem;"></i></div>
-                        <h4>Leadership</h4>
-                        <p>Natural leaders emerge to guide the team to victory.</p>
+                    <div class="col-lg-4 col-md-12">
+                        <div class="custom-card p-4 h-100" style="border-top: 4px solid var(--secondary-color);">
+                            <div class="mb-4 text-secondary"><i class="bi bi-flag-fill" style="font-size: 3rem;"></i></div>
+                            <h4 class="fw-bold mb-3">Leadership</h4>
+                            <p class="text-muted mb-0">Natural leaders organically emerge to coordinate roles, delegate tasks, and guide the group to victory before the clock runs out.</p>
+                        </div>
                     </div>
                 </div>
             </div>

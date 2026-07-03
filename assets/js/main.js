@@ -53,12 +53,19 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     // Navbar Active State Logic
-    const currentPath = window.location.pathname.split("/").pop();
+    const currentPath = window.location.pathname.split("/").pop().split("?")[0].split("#")[0];
     const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
     navLinks.forEach(link => {
         const linkPath = link.getAttribute('href');
-        // If the current path matches the href, or if we are at root and href is index.html
-        if (linkPath === currentPath || (currentPath === '' && linkPath === 'index.html')) {
+        if (!linkPath) return;
+
+        // Check exact match, root fallback, or detail page mappings
+        const isExactMatch = linkPath === currentPath;
+        const isRootFallback = (currentPath === '' || currentPath === 'index.html') && linkPath === 'index.html';
+        const isServiceDetailMatch = currentPath.startsWith('service-details') && linkPath === 'services.html';
+        const isBlogDetailMatch = currentPath.startsWith('blog-details') && linkPath === 'blog.html';
+
+        if (isExactMatch || isRootFallback || isServiceDetailMatch || isBlogDetailMatch) {
             link.classList.add('active');
             link.setAttribute('aria-current', 'page');
         } else {

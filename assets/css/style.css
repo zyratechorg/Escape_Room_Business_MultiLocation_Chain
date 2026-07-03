@@ -11,11 +11,11 @@
    CSS VARIABLES
    ============================================================ */
 :root {
-  --primary-color: #00ff88;
-  --primary-glow: rgba(0, 255, 136, 0.35);
-  --primary-dark: #00cc6a;
-  --secondary-color: #ff3366;
-  --secondary-glow: rgba(255, 51, 102, 0.35);
+  --primary-color: #008a4f; /* High-contrast green for light mode visibility */
+  --primary-glow: rgba(0, 138, 79, 0.25);
+  --primary-dark: #006b3c;
+  --secondary-color: #d11f4d; /* High-contrast pink/red for light mode visibility */
+  --secondary-glow: rgba(209, 31, 77, 0.25);
   --tertiary-color: #1a1a2e;
   --accent-purple: #7c3aed;
 
@@ -42,6 +42,11 @@
 }
 
 [data-theme="dark"] {
+  --primary-color: #00ff88; /* Vibrant neon green for dark mode */
+  --primary-glow: rgba(0, 255, 136, 0.35);
+  --primary-dark: #00cc6a;
+  --secondary-color: #ff3366; /* Vibrant neon pink for dark mode */
+  --secondary-glow: rgba(255, 51, 102, 0.35);
   --bg-color: #0d0d1a;
   --text-color: #e2e8f0;
   --text-muted: #94a3b8;
@@ -70,8 +75,17 @@
   background-color: var(--card-bg) !important;
 }
 
-[data-theme="light"] .text-white:not(footer):not(footer *):not([style*="linear-gradient"] *):not([style*="linear-gradient"]):not(.badge) {
+[data-theme="light"] .text-white:not(footer):not(footer *):not([style*="linear-gradient"] *):not([style*="linear-gradient"]):not(.badge):not(.dark-overlay):not(.dark-overlay *):not(.page-hero):not(.page-hero *):not(.hero-section):not(.hero-section *):not(.bg-dark):not(.bg-dark *) {
   color: var(--text-color) !important;
+}
+
+/* Ensure elements inside dark overlays keep white text in light mode */
+html[data-theme="light"] .dark-overlay .text-white,
+html[data-theme="light"] .dark-overlay h2.text-white,
+html[data-theme="light"] .dark-overlay strong.text-white,
+html[data-theme="light"] .page-hero .text-white,
+html[data-theme="light"] .bg-dark .text-white {
+  color: #ffffff !important;
 }
 
 [data-theme="light"] .table-dark {
@@ -101,11 +115,15 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-h1, h2, h3, h4, h5, h6 {
-  font-weight: 700;
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
+  font-weight: 600 !important;
   line-height: 1.25;
   letter-spacing: -0.02em;
   color: var(--text-color);
+}
+
+p {
+  font-weight: 450 !important;
 }
 
 p, .card { color: var(--text-color); }
@@ -1363,4 +1381,53 @@ footer ul.list-unstyled a:hover {
 }
 .badge:hover {
   transform: scale(1.1) translateY(-1px);
+}
+
+/* ============================================================
+   BRAND UTILITY COLOR OVERRIDES (Strict Brand Colors)
+   ============================================================ */
+.text-primary {
+  color: var(--primary-color) !important;
+}
+.text-secondary {
+  color: var(--secondary-color) !important;
+}
+.bg-primary {
+  background-color: var(--primary-color) !important;
+  color: #000000 !important;
+}
+.bg-secondary {
+  background-color: var(--secondary-color) !important;
+  color: #ffffff !important;
+}
+.border-primary {
+  border-color: var(--primary-color) !important;
+}
+.border-secondary {
+  border-color: var(--secondary-color) !important;
+}
+.btn-outline-primary {
+  color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+}
+.btn-outline-primary:hover {
+  background-color: var(--primary-color) !important;
+  color: #000000 !important;
+}
+.btn-primary {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+  color: #000000 !important;
+}
+.btn-primary:hover {
+  background-color: var(--primary-dark) !important;
+  border-color: var(--primary-dark) !important;
+  color: #000000 !important;
+}
+/* Force all icons using text-success, text-warning, text-info, text-danger to brand colors */
+.text-success {
+  color: var(--primary-color) !important;
+}
+.text-warning, .text-info, .text-danger {
+  color: var(--secondary-color) !important;
 }

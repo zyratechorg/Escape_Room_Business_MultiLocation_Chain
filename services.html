@@ -26,23 +26,23 @@
             <!-- Desktop Menu -->
             <div class="collapse navbar-collapse d-none d-xl-flex justify-content-between" id="desktopMenu">
                 <ul class="navbar-nav mx-auto">
-                    <li class="nav-item"><a class="nav-link active" href="index.html">Home 1</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home 1</a></li>
                     <li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
                     <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
-                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
                     <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
                     <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
                     <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
                     <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
                 </ul>
-                 <div class="d-flex align-items-center gap-3">
-                    <a href="login.html" class="btn-navbar-login">Login</a>
+                  <div class="d-flex align-items-center gap-3">
                     <!-- RTL Toggle -->
                     <button onclick="toggleRTL()" class="btn-navbar-icon">RTL</button>
                     <!-- Theme Toggle -->
                     <button id="theme-toggle" class="btn-navbar-icon">
                         <i class="bi bi-sun fs-5"></i>
                     </button>
+                    <a href="login.html" class="btn-navbar-login">Login</a>
                 </div>
             </div>
         </div>
@@ -61,18 +61,18 @@
                 <li class="nav-item"><a class="nav-link fs-5 py-2" href="index.html">Home 1</a></li>
                 <li class="nav-item"><a class="nav-link fs-5 py-2" href="home-2.html">Home 2</a></li>
                 <li class="nav-item"><a class="nav-link fs-5 py-2" href="about.html">About Us</a></li>
-                <li class="nav-item"><a class="nav-link fs-5 py-2" href="services.html">Services</a></li>
+                <li class="nav-item"><a class="nav-link fs-5 py-2 active" href="services.html">Services</a></li>
                 <li class="nav-item"><a class="nav-link fs-5 py-2" href="pricing.html">Pricing</a></li>
                 <li class="nav-item"><a class="nav-link fs-5 py-2" href="blog.html">Blog</a></li>
                 <li class="nav-item"><a class="nav-link fs-5 py-2" href="contact.html">Contact</a></li>
                 <li class="nav-item"><a class="nav-link fs-5 py-2" href="dashboard.html">Dashboard</a></li>
             </ul>
             <div class="d-grid gap-2">
-                <a href="login.html" class="btn-navbar-login mb-2">Login</a>
-                <div class="d-flex gap-2 w-100">
+                <div class="d-flex gap-2 w-100 mb-2">
                     <button onclick="toggleRTL()" class="btn btn-outline-secondary fw-bold w-50 py-2 flex-grow-1" style="color: var(--text-color);">RTL</button>
                     <button class="btn btn-outline-secondary fw-bold w-50 py-2 flex-grow-1 theme-toggle-btn" style="color: var(--text-color);"><i class="bi bi-sun"></i> Theme</button>
                 </div>
+                <a href="login.html" class="btn-navbar-login">Login</a>
             </div>
         </div>
     </div>
@@ -88,40 +88,49 @@
         <section class="py-4">
             <div class="container">
                 <div class="row g-4">
-                    <!-- Card 1 -->
-                    <div class="col-md-6 col-lg-3">
-                        <div class="custom-card h-100 d-flex flex-column">
-                            <img src="assets/images/room1.jpg" class="card-img-top" alt="The Heist" style="aspect-ratio: 16/9; height: auto; object-fit: cover; border-radius: 5px 5px 0 0;">
-                            <div class="card-body d-flex flex-column flex-grow-1 text-start">
-                                <h4 class="fw-bold mb-2">The Heist</h4>
-                                <div class="d-flex justify-content-between text-muted small mb-3">
-                                    <span><i class="bi bi-people-fill me-1"></i>2-6 Players</span>
-                                    <span><i class="bi bi-clock-fill me-1"></i>60 Min</span>
-                                    <span><i class="bi bi-bar-chart-fill me-1 text-warning"></i>Hard</span>
+                    <!-- Highlighted Horizontal Card 1 -->
+                    <div class="col-lg-6">
+                        <div class="custom-card h-100 d-flex flex-column flex-md-row overflow-hidden" style="border: 2px solid var(--primary-color);">
+                            <img src="assets/images/room1.jpg" alt="The Heist" style="width: 100%; md-width: 45%; max-height: 300px; object-fit: cover;">
+                            <div class="card-body d-flex flex-column text-start p-4 justify-content-between" style="width: 100%;">
+                                <div>
+                                    <span class="badge bg-primary text-dark mb-2 px-3 py-1.5 rounded-pill">Most Popular</span>
+                                    <h3 class="fw-bold mb-2">The Heist</h3>
+                                    <div class="d-flex gap-3 text-muted small mb-3">
+                                        <span><i class="bi bi-people-fill me-1"></i>2-6 Players</span>
+                                        <span><i class="bi bi-clock-fill me-1"></i>60 Min</span>
+                                        <span><i class="bi bi-bar-chart-fill me-1 text-secondary"></i>Hard</span>
+                                    </div>
+                                    <p class="text-muted small">Infiltrate a high-security bank vault and steal the diamond before time runs out. The ultimate test of logic and nerves.</p>
                                 </div>
-                                <p class="text-muted flex-grow-1 small">Infiltrate a high-security bank vault and steal the diamond before time runs out.</p>
-                                <a href="service-details.html" class="btn btn-outline-primary btn-sm mt-auto w-100">Book Now / Details</a>
+                                <a href="service-details.html" class="btn btn-primary mt-3 w-100">Book Now / Details</a>
                             </div>
                         </div>
                     </div>
-                    <!-- Card 2 -->
-                    <div class="col-md-6 col-lg-3">
-                        <div class="custom-card h-100 d-flex flex-column">
-                            <img src="assets/images/zombie.jpg" class="card-img-top" alt="Zombie Outbreak" style="aspect-ratio: 16/9; height: auto; object-fit: cover; border-radius: 5px 5px 0 0;">
-                            <div class="card-body d-flex flex-column flex-grow-1 text-start">
-                                <h4 class="fw-bold mb-2">Zombie Outbreak</h4>
-                                <div class="d-flex justify-content-between text-muted small mb-3">
-                                    <span><i class="bi bi-people-fill me-1"></i>4-8 Players</span>
-                                    <span><i class="bi bi-clock-fill me-1"></i>60 Min</span>
-                                    <span><i class="bi bi-bar-chart-fill me-1 text-danger"></i>Extreme</span>
+                    <!-- Highlighted Horizontal Card 2 -->
+                    <div class="col-lg-6">
+                        <div class="custom-card h-100 d-flex flex-column flex-md-row overflow-hidden" style="border: 2px solid var(--secondary-color);">
+                            <img src="assets/images/zombie.jpg" alt="Zombie Outbreak" style="width: 100%; md-width: 45%; max-height: 300px; object-fit: cover;">
+                            <div class="card-body d-flex flex-column text-start p-4 justify-content-between" style="width: 100%;">
+                                <div>
+                                    <span class="badge bg-secondary text-white mb-2 px-3 py-1.5 rounded-pill">Thriller Pick</span>
+                                    <h3 class="fw-bold mb-2">Zombie Outbreak</h3>
+                                    <div class="d-flex gap-3 text-muted small mb-3">
+                                        <span><i class="bi bi-people-fill me-1"></i>4-8 Players</span>
+                                        <span><i class="bi bi-clock-fill me-1"></i>60 Min</span>
+                                        <span><i class="bi bi-bar-chart-fill me-1 text-secondary"></i>Extreme</span>
+                                    </div>
+                                    <p class="text-muted small">Find the cure in an abandoned lab before the horde breaks down the doors. Adrenaline-fueled horror experience.</p>
                                 </div>
-                                <p class="text-muted flex-grow-1 small">Find the cure in an abandoned lab before the horde breaks down the doors.</p>
-                                <a href="service-details.html" class="btn btn-outline-primary btn-sm mt-auto w-100">Book Now / Details</a>
+                                <a href="service-details.html" class="btn btn-secondary mt-3 w-100">Book Now / Details</a>
                             </div>
                         </div>
                     </div>
+                </div>
+
+                <div class="row g-4 mt-2">
                     <!-- Card 3 -->
-                    <div class="col-md-6 col-lg-3">
+                    <div class="col-lg-4 col-md-6">
                         <div class="custom-card h-100 d-flex flex-column">
                             <img src="assets/images/asylum.jpg" class="card-img-top" alt="Asylum" style="aspect-ratio: 16/9; height: auto; object-fit: cover; border-radius: 5px 5px 0 0;">
                             <div class="card-body d-flex flex-column flex-grow-1 text-start">
@@ -129,7 +138,7 @@
                                 <div class="d-flex justify-content-between text-muted small mb-3">
                                     <span><i class="bi bi-people-fill me-1"></i>2-5 Players</span>
                                     <span><i class="bi bi-clock-fill me-1"></i>60 Min</span>
-                                    <span><i class="bi bi-bar-chart-fill me-1 text-warning"></i>Hard</span>
+                                    <span><i class="bi bi-bar-chart-fill me-1 text-secondary"></i>Hard</span>
                                 </div>
                                 <p class="text-muted flex-grow-1 small">Escape the creepy halls of a haunted asylum before the night is over.</p>
                                 <a href="service-details.html" class="btn btn-outline-primary btn-sm mt-auto w-100">Book Now / Details</a>
@@ -137,7 +146,7 @@
                         </div>
                     </div>
                     <!-- Card 4 -->
-                    <div class="col-md-6 col-lg-3">
+                    <div class="col-lg-4 col-md-6">
                         <div class="custom-card h-100 d-flex flex-column">
                             <img src="assets/images/mars.jpg" class="card-img-top" alt="Mars Rescue" style="aspect-ratio: 16/9; height: auto; object-fit: cover; border-radius: 5px 5px 0 0;">
                             <div class="card-body d-flex flex-column flex-grow-1 text-start">
@@ -145,7 +154,7 @@
                                 <div class="d-flex justify-content-between text-muted small mb-3">
                                     <span><i class="bi bi-people-fill me-1"></i>3-6 Players</span>
                                     <span><i class="bi bi-clock-fill me-1"></i>60 Min</span>
-                                    <span><i class="bi bi-bar-chart-fill me-1 text-success"></i>Medium</span>
+                                    <span><i class="bi bi-bar-chart-fill me-1 text-primary"></i>Medium</span>
                                 </div>
                                 <p class="text-muted flex-grow-1 small">Restore power to your stranded rover on Mars before oxygen levels deplete.</p>
                                 <a href="service-details.html" class="btn btn-outline-primary btn-sm mt-auto w-100">Book Now / Details</a>
@@ -153,7 +162,7 @@
                         </div>
                     </div>
                     <!-- Card 5 -->
-                    <div class="col-md-6 col-lg-3">
+                    <div class="col-lg-4 col-md-12">
                         <div class="custom-card h-100 d-flex flex-column">
                             <img src="assets/images/pharaoh.jpg" class="card-img-top" alt="Pharaoh's Tomb" style="aspect-ratio: 16/9; height: auto; object-fit: cover; border-radius: 5px 5px 0 0;">
                             <div class="card-body d-flex flex-column flex-grow-1 text-start">
@@ -161,15 +170,18 @@
                                 <div class="d-flex justify-content-between text-muted small mb-3">
                                     <span><i class="bi bi-people-fill me-1"></i>2-6 Players</span>
                                     <span><i class="bi bi-clock-fill me-1"></i>60 Min</span>
-                                    <span><i class="bi bi-bar-chart-fill me-1 text-success"></i>Medium</span>
+                                    <span><i class="bi bi-bar-chart-fill me-1 text-primary"></i>Medium</span>
                                 </div>
                                 <p class="text-muted flex-grow-1 small">Solve the ancient riddles to escape the cursed tomb of the Pharaoh.</p>
                                 <a href="service-details.html" class="btn btn-outline-primary btn-sm mt-auto w-100">Book Now / Details</a>
                             </div>
                         </div>
                     </div>
+                </div>
+
+                <div class="row g-4 mt-2">
                     <!-- Card 6 -->
-                    <div class="col-md-6 col-lg-3">
+                    <div class="col-lg-4 col-md-6">
                         <div class="custom-card h-100 d-flex flex-column">
                             <img src="assets/images/room2.jpg" class="card-img-top" alt="Secret Agent" style="aspect-ratio: 16/9; height: auto; object-fit: cover; border-radius: 5px 5px 0 0;">
                             <div class="card-body d-flex flex-column flex-grow-1 text-start">
@@ -177,7 +189,7 @@
                                 <div class="d-flex justify-content-between text-muted small mb-3">
                                     <span><i class="bi bi-people-fill me-1"></i>4-8 Players</span>
                                     <span><i class="bi bi-clock-fill me-1"></i>60 Min</span>
-                                    <span><i class="bi bi-bar-chart-fill me-1 text-warning"></i>Hard</span>
+                                    <span><i class="bi bi-bar-chart-fill me-1 text-secondary"></i>Hard</span>
                                 </div>
                                 <p class="text-muted flex-grow-1 small">Uncover the double agent and stop the launch sequence in this spy thriller.</p>
                                 <a href="service-details.html" class="btn btn-outline-primary btn-sm mt-auto w-100">Book Now / Details</a>
@@ -185,7 +197,7 @@
                         </div>
                     </div>
                     <!-- Card 7 -->
-                    <div class="col-md-6 col-lg-3">
+                    <div class="col-lg-4 col-md-6">
                         <div class="custom-card h-100 d-flex flex-column">
                             <img src="assets/images/submarine.jpg" class="card-img-top" alt="Submarine Down" style="aspect-ratio: 16/9; height: auto; object-fit: cover; border-radius: 5px 5px 0 0;">
                             <div class="card-body d-flex flex-column flex-grow-1 text-start">
@@ -193,7 +205,7 @@
                                 <div class="d-flex justify-content-between text-muted small mb-3">
                                     <span><i class="bi bi-people-fill me-1"></i>3-6 Players</span>
                                     <span><i class="bi bi-clock-fill me-1"></i>60 Min</span>
-                                    <span><i class="bi bi-bar-chart-fill me-1 text-danger"></i>Extreme</span>
+                                    <span><i class="bi bi-bar-chart-fill me-1 text-secondary"></i>Extreme</span>
                                 </div>
                                 <p class="text-muted flex-grow-1 small">Fix the engines of a sinking submarine before the pressure becomes too much.</p>
                                 <a href="service-details.html" class="btn btn-outline-primary btn-sm mt-auto w-100">Book Now / Details</a>
@@ -201,7 +213,7 @@
                         </div>
                     </div>
                     <!-- Card 8 -->
-                    <div class="col-md-6 col-lg-3">
+                    <div class="col-lg-4 col-md-12">
                         <div class="custom-card h-100 d-flex flex-column">
                             <img src="assets/images/wizard.jpg" class="card-img-top" alt="Wizard's Tower" style="aspect-ratio: 16/9; height: auto; object-fit: cover; border-radius: 5px 5px 0 0;">
                             <div class="card-body d-flex flex-column flex-grow-1 text-start">
@@ -209,7 +221,7 @@
                                 <div class="d-flex justify-content-between text-muted small mb-3">
                                     <span><i class="bi bi-people-fill me-1"></i>2-5 Players</span>
                                     <span><i class="bi bi-clock-fill me-1"></i>60 Min</span>
-                                    <span><i class="bi bi-bar-chart-fill me-1 text-success"></i>Medium</span>
+                                    <span><i class="bi bi-bar-chart-fill me-1 text-primary"></i>Medium</span>
                                 </div>
                                 <p class="text-muted flex-grow-1 small">Master the elements and break the spell to escape the dark wizard's tower.</p>
                                 <a href="service-details.html" class="btn btn-outline-primary btn-sm mt-auto w-100">Book Now / Details</a>

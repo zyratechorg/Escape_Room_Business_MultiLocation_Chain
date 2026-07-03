@@ -15,7 +15,9 @@ const filesToUpdate = [
     '404.html',
     'coming-soon.html',
     'login.html',
-    'register.html'
+    'register.html',
+    'booking.html',
+    'gallery.html'
 ];
 
 const indexContent = fs.readFileSync('index.html', 'utf8');

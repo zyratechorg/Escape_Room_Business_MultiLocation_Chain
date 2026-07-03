@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
@@ -10,6 +10,144 @@
     <link rel="icon" type="image/png" href="assets/images/favicon.png">
 </head>
 <body>
+<!-- Header -->
+    <header class="navbar navbar-expand-xl sticky-top">
+        <div class="container">
+            <!-- Logo -->
+            <a class="brand-logo text-decoration-none d-flex align-items-center" href="index.html">
+                <i class="bi bi-door-closed-fill me-2"></i> EscapeX
+            </a>
+            
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+                <i class="bi bi-list fs-2" style="color: var(--text-color);"></i>
+            </button>
+
+            <!-- Desktop Menu -->
+            <div class="collapse navbar-collapse d-none d-xl-flex justify-content-between" id="desktopMenu">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home 1</a></li>
+                    <li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+                </ul>
+                  <div class="d-flex align-items-center gap-3">
+                    <!-- RTL Toggle -->
+                    <button onclick="toggleRTL()" class="btn-navbar-icon">RTL</button>
+                    <!-- Theme Toggle -->
+                    <button id="theme-toggle" class="btn-navbar-icon">
+                        <i class="bi bi-sun fs-5"></i>
+                    </button>
+                    <a href="login.html" class="btn-navbar-login">Login</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Offcanvas Menu -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="mobileMenu" style="background-color: var(--header-bg); color: var(--text-color);">
+        <div class="offcanvas-header">
+            <a class="brand-logo text-decoration-none d-flex align-items-center" href="index.html">
+                <i class="bi bi-door-closed-fill me-2"></i> EscapeX
+            </a>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="navbar-nav mb-4">
+                <li class="nav-item"><a class="nav-link fs-5 py-2" href="index.html">Home 1</a></li>
+                <li class="nav-item"><a class="nav-link fs-5 py-2" href="home-2.html">Home 2</a></li>
+                <li class="nav-item"><a class="nav-link fs-5 py-2" href="about.html">About Us</a></li>
+                <li class="nav-item"><a class="nav-link fs-5 py-2" href="services.html">Services</a></li>
+                <li class="nav-item"><a class="nav-link fs-5 py-2" href="pricing.html">Pricing</a></li>
+                <li class="nav-item"><a class="nav-link fs-5 py-2 active" href="blog.html">Blog</a></li>
+                <li class="nav-item"><a class="nav-link fs-5 py-2" href="contact.html">Contact</a></li>
+                <li class="nav-item"><a class="nav-link fs-5 py-2" href="dashboard.html">Dashboard</a></li>
+            </ul>
+            <div class="d-grid gap-2">
+                <div class="d-flex gap-2 w-100 mb-2">
+                    <button onclick="toggleRTL()" class="btn btn-outline-secondary fw-bold w-50 py-2 flex-grow-1" style="color: var(--text-color);">RTL</button>
+                    <button class="btn btn-outline-secondary fw-bold w-50 py-2 flex-grow-1 theme-toggle-btn" style="color: var(--text-color);"><i class="bi bi-sun"></i> Theme</button>
+                </div>
+                <a href="login.html" class="btn-navbar-login">Login</a>
+            </div>
+        </div>
+    </div>
+
+    
+
+<!-- Header -->
+    <header class="navbar navbar-expand-xl sticky-top">
+        <div class="container">
+            <!-- Logo -->
+            <a class="brand-logo text-decoration-none d-flex align-items-center" href="index.html">
+                <i class="bi bi-door-closed-fill me-2"></i> EscapeX
+            </a>
+            
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+                <i class="bi bi-list fs-2" style="color: var(--text-color);"></i>
+            </button>
+
+            <!-- Desktop Menu -->
+            <div class="collapse navbar-collapse d-none d-xl-flex justify-content-between" id="desktopMenu">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home 1</a></li>
+                    <li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+                </ul>
+                  <div class="d-flex align-items-center gap-3">
+                    <!-- RTL Toggle -->
+                    <button onclick="toggleRTL()" class="btn-navbar-icon">RTL</button>
+                    <!-- Theme Toggle -->
+                    <button id="theme-toggle" class="btn-navbar-icon">
+                        <i class="bi bi-sun fs-5"></i>
+                    </button>
+                    <a href="login.html" class="btn-navbar-login">Login</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Offcanvas Menu -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="mobileMenu" style="background-color: var(--header-bg); color: var(--text-color);">
+        <div class="offcanvas-header">
+            <a class="brand-logo text-decoration-none d-flex align-items-center" href="index.html">
+                <i class="bi bi-door-closed-fill me-2"></i> EscapeX
+            </a>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="navbar-nav mb-4">
+                <li class="nav-item"><a class="nav-link fs-5 py-2" href="index.html">Home 1</a></li>
+                <li class="nav-item"><a class="nav-link fs-5 py-2" href="home-2.html">Home 2</a></li>
+                <li class="nav-item"><a class="nav-link fs-5 py-2" href="about.html">About Us</a></li>
+                <li class="nav-item"><a class="nav-link fs-5 py-2" href="services.html">Services</a></li>
+                <li class="nav-item"><a class="nav-link fs-5 py-2" href="pricing.html">Pricing</a></li>
+                <li class="nav-item"><a class="nav-link fs-5 py-2" href="blog.html">Blog</a></li>
+                <li class="nav-item"><a class="nav-link fs-5 py-2" href="contact.html">Contact</a></li>
+                <li class="nav-item"><a class="nav-link fs-5 py-2" href="dashboard.html">Dashboard</a></li>
+            </ul>
+            <div class="d-grid gap-2">
+                <div class="d-flex gap-2 w-100 mb-2">
+                    <button onclick="toggleRTL()" class="btn btn-outline-secondary fw-bold w-50 py-2 flex-grow-1" style="color: var(--text-color);">RTL</button>
+                    <button class="btn btn-outline-secondary fw-bold w-50 py-2 flex-grow-1 theme-toggle-btn" style="color: var(--text-color);"><i class="bi bi-sun"></i> Theme</button>
+                </div>
+                <a href="login.html" class="btn-navbar-login">Login</a>
+            </div>
+        </div>
+    </div>
+
+    
+
 <!-- Header -->
     <header class="navbar navbar-expand-xl sticky-top">
         <div class="container">
