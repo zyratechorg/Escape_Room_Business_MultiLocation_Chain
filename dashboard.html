@@ -55,6 +55,13 @@
                     </a>
                 </li>
             </ul>
+            <div class="d-xl-none mb-2">
+                <hr>
+                <div class="d-flex gap-2 w-100 px-2">
+                    <button onclick="toggleRTL()" class="btn btn-outline-secondary fw-bold w-50 py-2 flex-grow-1" style="color: var(--text-color); border-color: var(--card-border);">RTL</button>
+                    <button class="btn btn-outline-secondary fw-bold w-50 py-2 flex-grow-1 theme-toggle-btn" style="color: var(--text-color); border-color: var(--card-border);"><i class="bi bi-sun"></i> Theme</button>
+                </div>
+            </div>
             <hr>
             <div>
                 <a href="login.html" class="nav-link text-danger d-flex align-items-center px-3 py-2" style="font-weight: 500; border-radius: 10px; transition: background 0.2s;" onmouseover="this.style.background='rgba(220,53,69,0.1)'" onmouseout="this.style.background='transparent'">
@@ -71,8 +78,8 @@
                 </button>
                 <span class="fs-4 fw-bold" style="color: var(--text-color);">Welcome Back!</span>
                 <div class="ms-auto d-flex align-items-center gap-3">
-                    <button onclick="toggleRTL()" class="btn-navbar-icon">RTL</button>
-                    <button id="theme-toggle" class="btn-navbar-icon"><i class="bi bi-sun"></i></button>
+                    <button onclick="toggleRTL()" class="btn-navbar-icon d-none d-xl-inline-block">RTL</button>
+                    <button id="theme-toggle" class="btn-navbar-icon d-none d-xl-inline-block"><i class="bi bi-sun"></i></button>
                     
                     <!-- User Profile Dropdown -->
                     <div class="dropdown">

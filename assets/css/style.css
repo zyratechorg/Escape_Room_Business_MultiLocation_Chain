@@ -474,7 +474,7 @@ img { max-width: 100%; }
   position: relative;
   background-color: #1a1a2e;
   background-size: cover;
-  background-position: center;
+  background-position: center 30%;
   background-repeat: no-repeat;
   overflow: hidden;
 }
@@ -999,6 +999,10 @@ a:not(footer a):has(> .bi-instagram):hover {
   color: var(--text-muted) !important;
 }
 
+[data-theme="light"] .sidebar .nav-link.active {
+  color: #ffffff !important;
+}
+
 [data-theme="light"] .sidebar .nav-link:hover:not(.active) {
   color: var(--text-color) !important;
   background: rgba(0, 0, 0, 0.04);
@@ -1179,13 +1183,13 @@ a:not(footer a):has(> .bi-instagram):hover {
    RESPONSIVE TWEAKS
    ============================================================ */
 @media (max-width: 1199.98px) {
-  .hero-section { min-height: 80vh; padding: 100px 0 80px; align-items: flex-end; }
+  .hero-section { min-height: 80vh; padding: 100px 0 80px; align-items: center; }
   .page-hero { padding: 72px 0; min-height: 280px; }
   .hero-section h1 { font-size: clamp(2rem, 8vw, 3rem); }
 }
 
 @media (max-width: 767.98px) {
-  .hero-section { min-height: 80vh; align-items: flex-end; padding-top: 180px !important; padding-bottom: 60px !important; background-position: top center !important; }
+  .hero-section { min-height: 80vh; align-items: center; padding-top: 180px !important; padding-bottom: 60px !important; background-position: top center !important; }
   .section-title { font-size: 1.75rem; }
   .pricing-card.featured { transform: scale(1.0); }
 }
@@ -1430,4 +1434,58 @@ footer ul.list-unstyled a:hover {
 }
 .text-warning, .text-info, .text-danger {
   color: var(--secondary-color) !important;
+}
+
+/* ============================================================
+   DASHBOARD RTL SUPPORT
+   ============================================================ */
+[dir="rtl"] #wrapper {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .sidebar {
+  border-right: none !important;
+  border-left: 1px solid rgba(255,255,255,0.06) !important;
+}
+
+[dir="rtl"][data-theme="light"] .sidebar {
+  border-right: none !important;
+  border-left: 1px solid var(--card-border) !important;
+}
+
+[dir="rtl"] .sidebar .nav-link {
+  border-left: none !important;
+  border-right: 3px solid transparent !important;
+}
+
+[dir="rtl"] .sidebar .nav-link:hover:not(.active) {
+  transform: translateX(-4px) !important;
+  border-right-color: var(--primary-color) !important;
+  border-left-color: transparent !important;
+}
+
+@media (max-width: 1199.98px) {
+  [dir="rtl"] .sidebar.offcanvas-start {
+    right: 0 !important;
+    left: auto !important;
+    transform: translateX(100%) !important;
+  }
+  [dir="rtl"] .sidebar.offcanvas-start.show {
+    transform: none !important;
+  }
+}
+
+/* ============================================================
+   FORM CHECKBOX RTL SUPPORT
+   ============================================================ */
+[dir="rtl"] .form-check {
+  padding-left: 0 !important;
+  padding-right: 1.5em !important;
+  text-align: right !important;
+}
+
+[dir="rtl"] .form-check-input {
+  float: right !important;
+  margin-left: 0 !important;
+  margin-right: -1.5em !important;
 }
