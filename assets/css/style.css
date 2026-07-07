@@ -1207,6 +1207,10 @@ a:not(footer a):has(> .bi-instagram):hover {
   border-left: 1px solid var(--input-border) !important;
 }
 
+[data-theme="light"] .offcanvas .btn-close-white {
+  filter: none !important;
+}
+
 .offcanvas-title { color: var(--primary-color) !important; }
 
 .offcanvas-body .nav-link {
@@ -1440,7 +1444,7 @@ footer ul.list-unstyled a:hover {
    DASHBOARD RTL SUPPORT
    ============================================================ */
 [dir="rtl"] #wrapper {
-  flex-direction: row-reverse;
+  flex-direction: row;
 }
 
 [dir="rtl"] .sidebar {
@@ -1456,6 +1460,7 @@ footer ul.list-unstyled a:hover {
 [dir="rtl"] .sidebar .nav-link {
   border-left: none !important;
   border-right: 3px solid transparent !important;
+  text-align: right !important;
 }
 
 [dir="rtl"] .sidebar .nav-link:hover:not(.active) {
@@ -1488,4 +1493,28 @@ footer ul.list-unstyled a:hover {
   float: right !important;
   margin-left: 0 !important;
   margin-right: -1.5em !important;
+}
+
+/* Hide the word "Theme" in mobile, tablet, and 1024px views (below xl breakpoint) */
+@media (max-width: 1199.98px) {
+  .theme-toggle-btn {
+    font-size: 0 !important;
+  }
+  .theme-toggle-btn i {
+    font-size: 1.1rem !important;
+  }
+}
+
+/* Ensure consistent heights for horizontal highlighted service cards on screens >= 768px (tablet, 1024px, and desktop) */
+@media (min-width: 768px) {
+  .horizontal-service-card {
+    height: 310px !important;
+  }
+  .horizontal-service-card .row {
+    height: 100% !important;
+  }
+  .horizontal-service-card img {
+    height: 100% !important;
+    object-fit: cover !important;
+  }
 }
