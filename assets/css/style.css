@@ -967,6 +967,9 @@ a:not(footer a):has(> .bi-instagram):hover {
   padding: 10px 16px !important;
   font-weight: 500;
   transition: all 0.25s ease;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
 }
 
 .sidebar .nav-link:hover,
@@ -1460,7 +1463,6 @@ footer ul.list-unstyled a:hover {
 [dir="rtl"] .sidebar .nav-link {
   border-left: none !important;
   border-right: 3px solid transparent !important;
-  text-align: right !important;
 }
 
 [dir="rtl"] .sidebar .nav-link:hover:not(.active) {
@@ -1508,7 +1510,7 @@ footer ul.list-unstyled a:hover {
 /* Ensure consistent heights for horizontal highlighted service cards on screens >= 768px (tablet, 1024px, and desktop) */
 @media (min-width: 768px) {
   .horizontal-service-card {
-    height: 310px !important;
+    height: 380px !important;
   }
   .horizontal-service-card .row {
     height: 100% !important;
@@ -1516,5 +1518,35 @@ footer ul.list-unstyled a:hover {
   .horizontal-service-card img {
     height: 100% !important;
     object-fit: cover !important;
+  }
+}
+
+/* Custom Responsive Timeline Borders (separators) */
+.timeline-item {
+  border-bottom: 1px solid var(--secondary-color) !important;
+  padding-bottom: 1.5rem !important;
+}
+.timeline-item.last {
+  border-bottom: none !important;
+  padding-bottom: 0 !important;
+}
+
+@media (min-width: 768px) {
+  .timeline-item {
+    border-bottom: none !important;
+    border-right: 1px solid var(--secondary-color) !important;
+    padding-bottom: 0 !important;
+  }
+  .timeline-item.last {
+    border-right: none !important;
+  }
+  
+  /* RTL Support for Timeline */
+  [dir="rtl"] .timeline-item {
+    border-right: none !important;
+    border-left: 1px solid var(--secondary-color) !important;
+  }
+  [dir="rtl"] .timeline-item.last {
+    border-left: none !important;
   }
 }
